@@ -292,6 +292,24 @@
                         Collaboratrice Juridique
                     </div>
                 </div>
+                <div class="col-lg-4 col-md-6 col-sm-6 mb30 wow fadeInRight" data-wow-delay=".6s">
+                    <div class="f-profile text-center">
+                        <div class="fp-wrap f-invert">
+                            <div class="fpw-overlay">
+                                <div class="fpwo-wrap">
+                                    <div class="fpwow-icons">
+                                        <a href="#"><i class="fa fa-facebook fa-lg"></i></a>
+                                        <a href="#"><i class="fa fa-linkedin fa-lg"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="fpw-overlay-btm"></div>
+                            <img src="assets/images/team/6.jpg" class="fp-image img-fluid" alt="">
+                        </div>
+                        <h4><a href="#">Pépé Théodore GBILIMOU</a></h4>
+                        Collaboratrice Juridique
+                    </div>
+                </div>
             </div>
             <p class="text-center"> <a href="{{route('about')}}"> <span class="p-title wow fadeInRight animated"
                         style="visibility: visible; animation-name: fadeInRight; background-color:black;padding:10px">Toute
