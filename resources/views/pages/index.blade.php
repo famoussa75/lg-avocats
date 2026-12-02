@@ -7,6 +7,7 @@
         data-mdb-ride="carousel">
         <!-- Indicators -->
         <ol class="carousel-indicators">
+            
             <li data-mdb-target="#de-carousel" data-mdb-slide-to="0" class="active"></li>
             <li data-mdb-target="#de-carousel" data-mdb-slide-to="1"></li>
             <li data-mdb-target="#de-carousel" data-mdb-slide-to="2"></li>
