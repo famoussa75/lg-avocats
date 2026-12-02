@@ -289,7 +289,7 @@
                             <img src="assets/images/team/3.jpg" class="fp-image img-fluid" alt="">
                         </div>
                         <h4><a href="#">Mamaïssata CAMARA</a></h4>
-                        Collaboratrice Juridique
+                        Avocate à la cour
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 col-sm-6 mb30 wow fadeInRight" data-wow-delay=".6s">
@@ -307,7 +307,7 @@
                             <img src="assets/images/team/6.jpg" class="fp-image img-fluid" alt="">
                         </div>
                         <h4><a href="#">Pépé Théodore GBILIMOU</a></h4>
-                        Collaboratrice Juridique
+                        Collaborateur Juridique
                     </div>
                 </div>
             </div>
